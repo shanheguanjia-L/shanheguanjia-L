@@ -1,4 +1,4 @@
-# Hi, I'm Ling 👋
+# Hi, I'm shanheguanjia-L 👋
 
 I turn small ideas into open-source tools.
 Each project starts as a problem I ran into, and ends up here so others can use it too.
@@ -23,13 +23,12 @@ Everything is calculated in the browser — nothing is uploaded. The page is in 
 - Exercise notes and images adapted from [wger](https://wger.de); food data from USDA FoodData Central
 - License: code MIT, exercise content and images CC BY-SA 4.0 ([details](https://github.com/shanheguanjia-L/fit-plan/blob/main/LICENSE))
 
-### [context-islands](https://github.com/shanheguanjia-L/context-islands) · [Try it (English)](https://shanheguanjia-l.github.io/context-islands/en/)
+### [context-islands](https://github.com/shanheguanjia-L/context-islands) · [Try it](https://shanheguanjia-l.github.io/context-islands/)
 
-A 12-week, game-style course on prompt engineering and context engineering for complete beginners.
-Each "island" hides one way AI fails; you beat it by predicting, experimenting and explaining *why* it happens — Octalysis × Feynman technique × Pomodoro.
-Progress stays in your browser. Available in English, Japanese, Traditional Chinese and Simplified Chinese.
+An interactive, browser-based learning game for Computer Science fundamentals, Prompt & Context Engineering, and Cloud AI Agent operations.
+Progress stays in your browser — no install or API key needed. Available in English, Traditional Chinese, Simplified Chinese, and Japanese.
 
-脈絡群島：給零基礎職場人士的 12 週提示詞工程與脈絡工程互動課程。每座島藏著一種 AI 失效方式，要先預測、做實驗、用 12 歲孩子聽得懂的話講出原理才能通關。
+脈絡群島：打開瀏覽器就能玩的資工底層原理、提示詞／脈絡工程與雲端 AI 代理實戰互動課程（支援繁中、簡中、英、日四語，進度存於本機瀏覽器）。
 
 - License: CC BY-SA 4.0 ([details](https://github.com/shanheguanjia-L/context-islands/blob/main/LICENSE))
 
