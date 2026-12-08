@@ -32,6 +32,22 @@ Progress stays in your browser — no install or API key needed. Available in En
 
 - License: CC BY-SA 4.0 ([details](https://github.com/shanheguanjia-L/context-islands/blob/main/LICENSE))
 
+### [prompt-model-router](https://github.com/shanheguanjia-L/prompt-model-router)
+
+A zero-dependency Agent Skill and Python classifier that scores prompt difficulty (`L1`–`L4`) across 6 dimensions with safety floors for high-stakes work, recommending matching models and thinking effort across Claude, Gemini, and OpenAI.
+
+提示詞難度分級與模型路由 Skill：用零相依 Python 腳本評估任務難度（`L1`–`L4`）與高風險保底門檻，避免簡單任務燒頂級模型、高風險任務派太輕量的模型。
+
+- License: MIT ([details](https://github.com/shanheguanjia-L/prompt-model-router/blob/main/LICENSE))
+
+### [site-scout](https://github.com/shanheguanjia-L/site-scout)
+
+A polite, zero-dependency Python CLI that locates official websites for small businesses from a company list CSV, respects `robots.txt` and per-domain rate limits, redacts personal contact data, and summarizes role-based emails (`info@`, `sales@`) plus website modernization clues.
+
+官網探路小工具：讀取中小企業名單 CSV，在遵守 `robots.txt` 與網域速率限制的前提下確認官網、遮蔽個人聯絡資料，整理公司代表信箱與網站改善線索。
+
+- License: MIT ([details](https://github.com/shanheguanjia-L/site-scout/blob/main/LICENSE))
+
 More projects are on the way.
 
 ## Contact
