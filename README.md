@@ -48,6 +48,14 @@ A polite, zero-dependency Python CLI that locates official websites for small bu
 
 - License: MIT ([details](https://github.com/shanheguanjia-L/site-scout/blob/main/LICENSE))
 
+### [brief-desk](https://github.com/shanheguanjia-L/brief-desk)
+
+A zero-dependency personal AI task desk in Python: turn a one-line request into a structured brief using your local Obsidian notes, run implementation on an isolated `git worktree` branch, verify with a second AI provider, and merge only when you click approve (with one-click backup tag revert).
+
+個人 AI 交辦台：講一句話，讀取本機 Obsidian 筆記整理成清楚任務，開獨立 `git worktree` 分支交給一家 AI 實作、再由另一家 AI 逐條驗收，附上花費上限與外送過濾，等你點頭才合併（隨時可一鍵還原）。
+
+- License: MIT ([details](https://github.com/shanheguanjia-L/brief-desk/blob/main/LICENSE))
+
 More projects are on the way.
 
 ## Contact
